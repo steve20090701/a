@@ -339,7 +339,13 @@ TVB无线新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 东森新闻,socks5://43.167.220.30:58921/http://211.72.174.95:8138/0.ts
 三立新闻,socks5://43.167.220.30:58921/https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
 中天新闻,socks5://43.167.220.30:58921/https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
-
+中天新闻,socks5://43.167.220.30:58921/https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/CTINews_1.m3u8
+中天新闻,socks5://43.167.220.30:58921/https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/CTINews_2.m3u8
+中天新闻,socks5://43.167.220.30:58921/https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/CTINews_3.m3u8
+中天新闻,socks5://43.167.220.30:58921/http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+中天新闻,socks5://43.167.220.30:58921/http://dev.sugonedu.com:8081/live/999ztxw.m3u8
+寰宇新闻socks5://43.167.220.30:58921/http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
+Tvbs新闻,socks5://43.167.220.30:58921/https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 东森新闻,socks5://43.167.220.30:58921/https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
 中视新闻,socks5://43.167.220.30:58921/https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
 华视新闻,socks5://43.167.220.30:58921/https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
