@@ -388,7 +388,7 @@ VIP_5,#genre#
 麻豆传媒,socks5://43.167.220.30:58921/http://125.227.210.55:1009/VideoInput/play.ts
 奧視1,socks5://43.167.220.30:58921/http://125.227.210.55:1022/VideoInput/play.ts
 奧視2,socks5://43.167.220.30:58921/http://125.227.210.55:3031/VideoInput/play.ts
-
+香蕉,socks5:http://82.38.80.135:9389/http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/117.ts
 
 
 浙江直播,#genre#
