@@ -313,7 +313,7 @@ CGTN俄罗斯语,http://jjzxg.ddns.net:7210/rtp/233.50.201.39:5140
 
 港澳,#genre#
 
-
+翡翠台,https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
 翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct4k/
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
@@ -326,6 +326,7 @@ CGTN俄罗斯语,http://jjzxg.ddns.net:7210/rtp/233.50.201.39:5140
 无线新闻,P2p://starvod.xyz:19806/557d5098116e4e1f9b14008ed764cc71.ts
 TVB无线新闻,http://cc.123.rr.kg/163189/wxxwt
 TVB无线新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+TVB无线新闻,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
 
 台視,socks5://43.167.220.30:58921/http://211.72.174.95:8112/0.ts
 中視,socks5://43.167.220.30:58921/http://211.72.174.95:8113/0.ts
